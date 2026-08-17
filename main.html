@@ -32,6 +32,23 @@
   .footer { text-align:center; color:#9aa1ac; font-size:12px; padding:10px 0 30px; }
   .green { color:#0f9d58; font-weight:700; }
   .red { color:#d93025; font-weight:700; }
+  h3 {
+    font-size:14px; margin:18px 0 8px; padding-bottom:5px;
+    border-bottom:2px solid #eef3ff; color:#333;
+  }
+  h3:first-child { margin-top:0; }
+  .sub-card {
+    background:#f8f9fb; border-radius:10px; padding:16px 18px; margin-bottom:14px;
+  }
+  .sub-card:last-child { margin-bottom:0; }
+  .sub-card h3 { margin-top:0; }
+  .alert {
+    border-radius:8px; padding:10px 14px; margin-top:8px; font-size:13px; line-height:1.7;
+  }
+  .alert-info { background:#eef6ff; border-left:3px solid #1a66ff; }
+  .alert-warn { background:#fff8e8; border-left:3px solid #f5a623; }
+  .alert-good { background:#eafaf1; border-left:3px solid #0f9d58; }
+  .note { font-size:13px; color:#8a919c; margin-top:6px; }
   @media print {
     body { background:#fff; padding:0; }
     .card { box-shadow:none; border:1px solid #ddd; page-break-inside:avoid; }
@@ -98,7 +115,7 @@
   <!-- 肉类选择 -->
   <div class="card">
     <h2>四、肉类选择指南</h2>
-    <p style="font-size:14px;color:var(--text-muted);margin-bottom:12px;">口诀：<b>四条腿不如两条腿，两条腿不如没有腿</b>。优先级：鱼 &gt; 鸡 &gt; 牛猪羊。一次肉量 = 一个手掌心大小（约80-100g）。</p>
+    <p style="font-size:14px;color:#8a919c;margin-bottom:12px;">口诀：<b>四条腿不如两条腿，两条腿不如没有腿</b>。优先级：鱼 &gt; 鸡 &gt; 牛猪羊。一次肉量 = 一个手掌心大小（约80-100g）。</p>
     <table>
       <thead><tr><th style="width:12%">级别</th><th style="width:30%">肉类</th><th>说明</th></tr></thead>
       <tbody>
@@ -112,9 +129,55 @@
     </div>
   </div>
 
+  <!-- 蔬菜水果指南 -->
+  <div class="card">
+    <h2>五、蔬菜水果指南</h2>
+    <p style="font-size:14px;color:#8a919c;margin-bottom:12px;">口诀：<b>蔬菜每天一顿绿叶菜，少油炒或做汤；水果一天1-2个拳头，两餐之间吃</b>。</p>
+
+    <h3>蔬菜</h3>
+    <table>
+      <thead><tr><th style="width:12%">级别</th><th style="width:35%">蔬菜</th><th>家常做法 & 说明</th></tr></thead>
+      <tbody>
+        <tr><td><span class="tag tag-eat">🟢 放心吃</span></td><td>白菜/娃娃菜、冬瓜、西兰花/花菜、番茄、白萝卜、豆芽、生菜/油麦菜、小白菜/油菜、海带、四季豆/豇豆、黄瓜（做熟）</td><td>醋溜白菜、白菜炖豆腐、清炒冬瓜、蒜蓉西兰花、番茄炒蛋、萝卜汤、清炒豆芽、白灼生菜、海带豆腐汤、清蒸茄子。每天保证一顿有绿叶菜</td></tr>
+        <tr><td><span class="tag tag-ok">🟡 限量</span></td><td>菠菜、香菇/金针菇、竹笋、南瓜</td><td>菠菜焯水后再炒（一周1-2次）；菌菇煮熟吃别喝浓汤；竹笋偶尔吃肠胃不好少吃；南瓜算主食，吃了少吃点饭</td></tr>
+        <tr><td><span class="tag tag-no">🔴 少碰</span></td><td>大量腌制蔬菜（泡菜/酸菜/酱菜）、油炸蔬菜（地三鲜/油焖茄子/干煸豆角）</td><td>腌菜盐太高不利尿酸；蔬菜本身没问题，油一炸就毁了</td></tr>
+      </tbody>
+    </table>
+    <div class="alert alert-info" style="margin-top:8px;">
+      <strong>做菜3原则：</strong> ① 炒菜少放油（一小勺够）；② 能蒸/煮/焯就别炒（油少一半）；③ 先吃菜再吃饭（升糖慢）。<b>买最便宜的当季菜就对了：夏天白菜冬瓜豆芽，冬天萝卜白菜。</b>
+    </div>
+
+    <h3 style="margin-top:16px;">水果</h3>
+    <table>
+      <thead><tr><th style="width:12%">级别</th><th style="width:35%">水果</th><th>一天量 & 说明</th></tr></thead>
+      <tbody>
+        <tr><td><span class="tag tag-eat">🟢 放心吃</span></td><td>西柚、苹果、水蜜桃、梨、猕猴桃、西瓜（1-2块）、李子</td><td>西柚半个/餐前；苹果桃梨各1个；猕猴桃1-2个；西瓜别抱半个挖。两餐之间吃（上午10点/下午3-4点）</td></tr>
+        <tr><td><span class="tag tag-ok">🟡 控制量</span></td><td>香蕉（半根-1根）、葡萄（10-15粒）、火龙果（半个）、芒果（1小个）</td><td>碳水/糖偏高，能吃但别吃多；葡萄一颗颗容易停不下来</td></tr>
+        <tr><td><span class="tag tag-no">🔴 少吃/不吃</span></td><td>榴莲、菠萝蜜、荔枝/龙眼（大量）、果干蜜饯（加糖）、果汁</td><td>糖+热量双高；果干=浓缩糖；果汁=纯糖水，纤维全没了</td></tr>
+      </tbody>
+    </table>
+    <div class="alert alert-info" style="margin-top:8px;">
+      <strong>吃水果3口诀：</strong> ① 一天总量 = 1-2个拳头大小；② 两餐之间吃，别饭后紧接着吃；③ 吃完整的别榨汁。
+    </div>
+
+    <h3 style="margin-top:16px;">一周蔬菜+水果搭配参考</h3>
+    <table class="schedule">
+      <thead><tr><th style="width:10%">星期</th><th style="width:40%">午餐蔬菜（家里带饭）</th><th style="width:30%">下午水果</th></tr></thead>
+      <tbody>
+        <tr><td class="day">周一</td><td>白菜炖豆腐 + 清炒油菜</td><td>苹果1个</td></tr>
+        <tr><td class="day">周二</td><td>番茄炒蛋 + 清炒豆芽</td><td>西柚半个</td></tr>
+        <tr><td class="day">周三</td><td>蒜蓉西兰花 + 冬瓜汤</td><td>水蜜桃1个</td></tr>
+        <tr><td class="day">周四</td><td>醋溜白菜 + 萝卜汤</td><td>苹果1个</td></tr>
+        <tr><td class="day">周五</td><td>清炒小白菜 + 海带豆腐汤</td><td>西柚半个</td></tr>
+        <tr><td class="day">周六</td><td>在家吃，多炒两个菜</td><td>水蜜桃1个</td></tr>
+        <tr><td class="day">周日</td><td>番茄蛋汤 + 蒜蓉油麦菜</td><td>苹果1个</td></tr>
+      </tbody>
+    </table>
+  </div>
+
   <!-- 外食规则 -->
   <div class="card">
-    <h2>五、外食点单规则</h2>
+    <h2>六、外食点单规则</h2>
     <ul>
       <li><b>核心一句话：</b> 烤的煎的可以，<span class="red">炸的全部不要，饮料换无糖</span></li>
       <li><b>肯德基：</b> 奥尔良烤鸡腿堡 / 滋滋yes烤鸡腿堡 + 玉米杯 + 无糖茶</li>
@@ -127,7 +190,7 @@
 
   <!-- 检查清单 -->
   <div class="card">
-    <h2>六、每日检查清单（做到4条=合格）</h2>
+    <h2>七、每日检查清单（做到4条=合格）</h2>
     <ul style="list-style:none; padding-left:6px;">
       <li>☐ 早餐吃了 燕麦/玉米 + 全蛋 + 豆浆/奶</li>
       <li>☐ 午餐执行了 先菜后饭 · 米饭2/3 · 不拌菜汁</li>
@@ -140,7 +203,7 @@
 
   <!-- 采购清单 -->
   <div class="card">
-    <h2>七、每周采购清单（约50-80元）</h2>
+    <h2>八、每周采购清单（约50-80元）</h2>
     <table>
       <thead><tr><th style="width:30%">类别</th><th>清单</th></tr></thead>
       <tbody>
@@ -154,7 +217,7 @@
 
   <!-- 目标 -->
   <div class="card">
-    <h2>八、3-6个月目标与复查</h2>
+    <h2>九、3-6个月目标与复查</h2>
     <table>
       <thead><tr><th style="width:22%">时间点</th><th style="width:30%">目标</th><th>复查</th></tr></thead>
       <tbody>
@@ -165,6 +228,109 @@
       </tbody>
     </table>
     <p style="font-size:13px;color:#8a919c;margin-top:8px;">预期：戒糖+减重后 GGT 明显下降、甘油三酯降20-30%、HbA1c回到5.6以下。若3个月指标无改善，消化内科就诊。</p>
+  </div>
+
+  <!-- 生活习惯 -->
+  <div class="card">
+    <h2>十、生活习惯指南（跟饮食一样重要）</h2>
+
+    <div class="sub-card">
+      <h3>1. 饮水 · 每天1500-2000ml</h3>
+      <table>
+        <thead><tr><th style="width:22%">时间</th><th>喝什么 / 喝多少</th></tr></thead>
+        <tbody>
+          <tr><td><b>起床后</b></td><td>1杯温水（300ml），唤醒代谢，促进排便</td></tr>
+          <tr><td><b>上午</b></td><td>黑咖啡1杯 + 随时喝水，合计500-600ml</td></tr>
+          <tr><td><b>午餐前后</b></td><td>饭前喝半杯水（增加饱腹感），饭后别猛灌</td></tr>
+          <tr><td><b>下午</b></td><td>绿茶1杯 + 随时喝水，合计500-600ml</td></tr>
+          <tr><td><b>运动前后</b></td><td>各喝1杯（200ml），少量多次</td></tr>
+          <tr><td><b>睡前1小时</b></td><td>半杯温水润喉，别喝太多（起夜影响睡眠）</td></tr>
+        </tbody>
+      </table>
+      <div class="alert alert-info">
+        <b>多喝水能帮肝脏排毒、加速代谢、减少假性饥饿</b>（很多时候"饿了"其实是渴了）。
+        <br><b class="red">绝对不喝：</b>奶茶、可乐、果汁、运动饮料——7条红线之一。
+      </div>
+    </div>
+
+    <div class="sub-card">
+      <h3>2. 睡眠 · 23:00前入睡，7-8小时</h3>
+      <table>
+        <thead><tr><th style="width:28%">项目</th><th>建议</th></tr></thead>
+        <tbody>
+          <tr><td><b>入睡时间</b></td><td>23:00前上床，23:30前睡着</td></tr>
+          <tr><td><b>睡眠时长</b></td><td>7-8小时（保证6:30-7:00自然醒）</td></tr>
+          <tr><td><b>睡前1小时</b></td><td>放下手机 → 听音乐 / 看书 / 拉伸</td></tr>
+          <tr><td><b>卧室环境</b></td><td>尽量全黑（拉窗帘 / 关指示灯），温度别太高</td></tr>
+          <tr><td><b>午休</b></td><td>有条件就午休15-20分钟，别超30分钟</td></tr>
+        </tbody>
+      </table>
+      <div class="alert alert-warn">
+        <b>为什么对你特别重要：</b>肝脏的自我修复主要在深度睡眠时进行（尤其23:00-3:00）。熬夜 → 肝得不到修复 → GGT和ALT降不下来。脂肪肝恢复一半靠饮食运动，一半靠睡好觉。
+      </div>
+    </div>
+
+    <div class="sub-card">
+      <h3>3. 久坐与日常活动 · 上班族专项</h3>
+      <table>
+        <thead><tr><th style="width:28%">时段</th><th>动作</th></tr></thead>
+        <tbody>
+          <tr><td><b>每坐45-60分钟</b></td><td>站起来活动2-3分钟（接水、上厕所、伸懒腰）</td></tr>
+          <tr><td><b>午饭后</b></td><td>下楼走10-15分钟再回工位，别吃完就坐</td></tr>
+          <tr><td><b>3层以内</b></td><td>爬楼梯不坐电梯（下楼可以坐，保护膝盖）</td></tr>
+          <tr><td><b>通勤</b></td><td>提前1-2站下车走路（每周3次就够，凑步数）</td></tr>
+          <tr><td><b>打电话/思考时</b></td><td>站着或走动，别坐着</td></tr>
+        </tbody>
+      </table>
+      <p class="note">碎片活动每天加起来多消耗100-150大卡，相当于每周多1次完整运动，还不费额外时间。</p>
+    </div>
+
+    <div class="sub-card">
+      <h3>4. 烹饪用油与调料</h3>
+      <table>
+        <thead><tr><th style="width:22%">类型</th><th style="width:32%">推荐</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td><b>炒菜用油</b></td><td><span class="green">橄榄油、茶籽油、菜籽油</span></td><td>植物油优于动物油，每天总量25-30g（约2汤匙）</td></tr>
+          <tr><td><b>少用/不用</b></td><td><span class="red">猪油、牛油、黄油</span></td><td>饱和脂肪直接拉LDL</td></tr>
+          <tr><td><b>盐</b></td><td>每天 ≤5g（约一啤酒瓶盖）</td><td>尿酸踩线，高钠不利；腌菜已算盐，别额外多加</td></tr>
+          <tr><td><b>糖</b></td><td><span class="red">尽量不加</span></td><td>红烧、糖醋类少做；果糖直接喂脂肪肝</td></tr>
+          <tr><td><b>酱油/醋</b></td><td>适量可以</td><td>酱油盐分高别倒太多；醋不影响血糖，可以用</td></tr>
+          <tr><td><b>葱姜蒜辣椒</b></td><td><span class="green">放心用</span></td><td>天然调料零热量，还能提味替代盐和糖</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sub-card">
+      <h3>5. 体重监测 · 每周1次，看趋势不看单次</h3>
+      <table>
+        <thead><tr><th style="width:28%">项目</th><th>建议</th></tr></thead>
+        <tbody>
+          <tr><td><b>称重频率</b></td><td><b>每周1次</b>，固定周日早晨起床排便后、吃早餐前</td></tr>
+          <tr><td><b>不要每天称</b></td><td>体重每天波动1-2kg很正常，天天称只会焦虑</td></tr>
+          <tr><td><b>记录方式</b></td><td>手机备忘录记下来，每月对比趋势</td></tr>
+          <tr><td><b>除了体重还看</b></td><td><b>腰围</b>——裤腰带松了=内脏脂肪在减，比体重更准</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sub-card">
+      <h3>6. 情绪与压力 · 真的影响指标</h3>
+      <table>
+        <thead><tr><th style="width:28%">问题</th><th>影响</th></tr></thead>
+        <tbody>
+          <tr><td><b>长期压力大</b></td><td>皮质醇升高 → 血糖升高、脂肪堆在肝脏、体重难降</td></tr>
+          <tr><td><b>焦虑/急躁</b></td><td>影响睡眠 → 肝脏修复差 → GGT降不下来</td></tr>
+          <tr><td><b>情绪化进食</b></td><td>压力大就想吃甜食/油炸，直接破功</td></tr>
+        </tbody>
+      </table>
+      <div class="alert alert-good">
+        <b>不花钱的减压方法：</b><br>
+        • 快走本身就是最好的减压——运动时分泌内啡肽，天然抗焦虑<br>
+        • 深呼吸：4秒吸气 → 7秒屏住 → 8秒呼出，做4轮，睡前或焦虑时用<br>
+        • 跟家人朋友聊聊天，别一个人扛着<br>
+        • 降低期望值：3-6个月慢慢来，方向对了就行
+      </div>
+    </div>
   </div>
 
   <div class="footer">
